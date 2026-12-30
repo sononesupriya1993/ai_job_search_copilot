@@ -219,5 +219,5 @@ This tool helps:
 # 👩‍💻 Author
 
 **Supriya Sonone** 
-Data Scientist | AI & Analytics Enthusiast  
+Data Analyst | AI & Analytics Enthusiast  
 Oslo, Norway
